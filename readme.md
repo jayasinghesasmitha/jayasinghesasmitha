@@ -28,15 +28,6 @@
 
 ---
 
-### 🔥 GitHub Stats & Insights
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=jayasinghesasmitha&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayasinghesasmitha&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ### 📚 Full stack development pojects
 
 | 💡 Project                              | 🚀 Tech Stack                 | 🔗 Links  |
