@@ -37,23 +37,6 @@
 
 ---
 
-### 📈 Activity & Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jayasinghesasmitha&theme=github-compact&area=true&hide_border=true" />
-</p>
-
----
-
-### ⚡ Streaks & Trophies
-
-<p align="center">
-  <img width="49%" src="https://streak-stats.demolab.com?user=jayasinghesasmitha&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-profile-trophy.vercel.app/?username=jayasinghesasmitha&theme=dracula&row=1&column=6&no-bg=true&no-frame=true" />
-</p>
-
----
-
 ### 📚 Full stack development pojects
 
 | 💡 Project                              | 🚀 Tech Stack                 | 🔗 Links  |
